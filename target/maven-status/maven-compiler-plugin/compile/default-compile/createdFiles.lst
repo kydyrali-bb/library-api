@@ -1,0 +1,4 @@
+com\example\libraryapi\controller\BookController.class
+com\example\libraryapi\model\Book.class
+com\example\libraryapi\service\BookService.class
+com\example\libraryapi\LibraryApiApplication.class
